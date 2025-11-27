@@ -1,0 +1,2 @@
+export const doctorFilterableFields = ["email", "contactNumber", "gender", "appointmentFee", "doctorSpecialists", "searchTerm", "specialists"]
+export const doctorSearchableFields = ["name", "email", "contactNumber"]
